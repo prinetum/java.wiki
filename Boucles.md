@@ -1,4 +1,4 @@
 # Foreach
-    `for (int value: listOfIntegers) {
+    for (int value: listOfIntegers) {
         average+=value;
-    }`
+    }
